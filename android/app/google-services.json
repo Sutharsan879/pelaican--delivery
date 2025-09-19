@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1082220165319",
+    "project_id": "pelaican-7532e",
+    "storage_bucket": "pelaican-7532e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1082220165319:android:8ca25efef2b085c29a26e2",
+        "android_client_info": {
+          "package_name": "com.pelaican.pelaican_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDy6lXjCuR_G5uogSKxpS4EQ-8MRXAAkg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1082220165319:android:c98e64ae9462162c9a26e2",
+        "android_client_info": {
+          "package_name": "com.pelaican.pelaican_delivery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDy6lXjCuR_G5uogSKxpS4EQ-8MRXAAkg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
